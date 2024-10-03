@@ -12,3 +12,6 @@ I will be teaching you in this interactive, simple, beginner course on how to pr
 * CSS properties and uses
 * JavaScript functions, variables, and parameters
 * Running and hosting the code
+
+## **Step 1**
+HTML is a language for frontend basics. When you open up a website, all of the buttons, text, and links you see are HTML elements.
