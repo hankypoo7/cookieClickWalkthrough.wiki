@@ -22,3 +22,7 @@ I will be teaching you in this interactive, simple, beginner course on how to pr
 
 ## **Step 1**
 
+**Creating proper HTML/CSS/js files**
+- Create a file called `index.html`. The 'index' part is the name (index.html is the default), and the '.html' is the file type.
+- Create a file called `style.css`. Same thing here, but 'style' is the default name.
+- Create a file called `script.js`. Same thing here again, but 'script' is the default name.
