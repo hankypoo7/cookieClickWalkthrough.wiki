@@ -13,9 +13,12 @@ I will be teaching you in this interactive, simple, beginner course on how to pr
 * JavaScript functions, variables, and parameters
 * Running and hosting the code
 
-- HTML is a language for frontend basics. When you open up a website, all of the buttons, text, and links you see are HTML elements.
+**What's the difference between the languages?**
+- HTML is a language that holds everything together. When you open up a website, all of the buttons, text, and links you see are HTML elements. Think of it as a base structure for all the different elements.
+
 - CSS is what makes the page look neat and colorful. Without it, everything would look unorganized and basic. 
-- JS/JavaScript is what
+
+- JS/JavaScript is what makes things happen. When you play a game, JavaScript makes the controls do something. For example, in a first person game, the key `W` is commonly used as a control for walking. JavaScript triggers a function when `W` is clicked, causing the player to walk forward. JavaScript uses a lot of [if/then/else] statements in functions.
 
 ## **Step 1**
 
