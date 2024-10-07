@@ -26,3 +26,9 @@ I will be teaching you in this interactive, simple, beginner course on how to pr
 - Create a file called `index.html`. The 'index' part is the name (index is the default), and the '.html' is the file type.
 - Create a file called `style.css`. Same thing here, but 'style' is the default name.
 - Create a file called `script.js`. Same thing here again, but 'script' is the default name.
+
+## **Step 2**
+
+**Formatting the file**
+In your `index.html` file, paste this code:
+
